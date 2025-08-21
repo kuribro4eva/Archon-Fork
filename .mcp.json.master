@@ -1,0 +1,93 @@
+{
+  "mcpServers": {
+      "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--isolated",
+        "--no-sandbox",
+        "--browser=chromium",
+        "--headless"
+      ],
+      "env": {
+        "DISPLAY": ":99"
+      }
+    },
+      "playwright-headed": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--isolated",
+        "--no-sandbox",
+        "--browser=chromium"
+      ],
+      "env": {
+        "DISPLAY": ":1"
+      }
+    },
+      "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "env": {
+        "DISPLAY": ":0"
+      }
+    },
+      "brave-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-brave-search"
+      ],
+      "env": {
+        "BRAVE_API_KEY": "BSA-S2VtbMdGJKdYaistSlHsKdD0ah6",
+        "DISPLAY": ":0"
+      }
+    },
+      "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "env": {
+        "DISPLAY": ":0"
+      }
+    },
+    "chrome-mcp-stdio": {
+      "command": "node",
+      "args": [
+        "/home/jon/.nvm/versions/node/v22.16.0/lib/node_modules/mcp-chrome-bridge/dist/mcp/mcp-server-stdio.js"
+      ]
+    },
+    "android-adb": {
+      "command": "npx",
+      "args": ["-y", "@landicefu/android-adb-mcp-server"],
+      "env": {
+        "ANDROID_HOME": "/home/jon/Android/Sdk"
+      }
+    },
+    "maestro": {
+      "command": "/home/jon/.maestro/bin/maestro",
+      "args": ["mcp"],
+      "env": {
+        "ANDROID_HOME": "/home/jon/Android/Sdk",
+        "PATH": "${PATH}:/home/jon/Android/Sdk/platform-tools:/home/jon/Android/Sdk/emulator"
+      }
+    },
+    "archon": {
+      "type": "http",
+      "url": "http://localhost:8051/mcp"
+    },
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--project-ref=fqfjgmsvnhspycgweulb"
+      ],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "sbp_2efbbaf179f405549f319a0adde78535bb7b61fd"
+      }
+    }
+  }
+}
